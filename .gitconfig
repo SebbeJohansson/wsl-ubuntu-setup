@@ -1,0 +1,7 @@
+[init]
+	defaultBranch = main
+[user]
+	name = SebbeJohansson
+	email = sebbe.johansson1995@gmail.com
+[push]
+	autoSetupRemote = true

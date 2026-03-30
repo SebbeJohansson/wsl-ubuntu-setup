@@ -1,8 +1,19 @@
-# Ignore everything by default
-*
-
-# Allow specific files
-!.gitignore
-!.zshrc
-!setup.sh
-!README.md
+.aws
+.azure
+.bash_history
+.bash_logout
+.bun/
+.cache/
+.motd_shown
+.npm/
+.nuxtrc
+.nvm/
+.profile
+.ssh/
+.sudo_as_admin_successful
+.viminfo
+.yarnrc
+.zcompdump
+.zsh_history
+opencode-setup/
+snap/
