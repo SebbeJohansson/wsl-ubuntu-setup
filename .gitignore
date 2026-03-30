@@ -1,0 +1,8 @@
+# Ignore everything by default
+*
+
+# Allow specific files
+!.gitignore
+!.zshrc
+!setup.sh
+!README.md
