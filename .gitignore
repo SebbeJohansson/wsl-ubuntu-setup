@@ -1,3 +1,6 @@
+# Ignore all subdirectories
+*/
+
 .aws
 .azure
 .bash_history

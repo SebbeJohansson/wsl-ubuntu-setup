@@ -41,3 +41,25 @@ export NVM_DIR="$HOME/.nvm"
 
 # Initialize zoxide
 eval "$(zoxide init zsh)"
+
+# Function to update terminal title and working directory
+update_terminal_title() {
+  echo -ne "\033]0;${PWD/#$HOME/~}\007"
+  echo -ne "\033]7;file://$(hostname)${PWD}\033\\"
+}
+
+# Update before each prompt
+precmd() {
+  update_terminal_title
+}
+
+# Update when changing directories
+chpwd() {
+  update_terminal_title
+}
+
+update_terminal_title
+
+# Force a prompt to display immediately (triggers precmd)
+zle-line-init() { update_terminal_title }
+zle -N zle-line-init
